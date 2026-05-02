@@ -1,0 +1,101 @@
+{
+    "products": [
+        {
+            "id": 1,
+            "name": "Bangladesh Mouse",
+            "category": "Electronics",
+            "price": 20,
+            "stock": 25,
+            "rating": 4.5,
+            "image": "https://example.com/images/mouse.jpg"
+        },
+        {
+            "id": 2,
+            "name": "England Headphones",
+            "category": "Electronics",
+            "price": 35,
+            "stock": 15,
+            "rating": 4.7,
+            "image": "https://example.com/images/headphones.jpg"
+        },
+        {
+            "id": 3,
+            "name": "USA Shoes",
+            "category": "Fashion",
+            "price": 28,
+            "stock": 30,
+            "rating": 4.3,
+            "image": "https://example.com/images/shoes.jpg"
+        },
+        {
+            "id": 4,
+            "name": "koli watch",
+            "category": "Electronics",
+            "price": 50,
+            "stock": 10,
+            "rating": 4.6,
+            "image": "https://example.com/images/smartwatch.jpg"
+        },
+        {
+            "id": 5,
+            "name": "Back part",
+            "category": "Accessories",
+            "price": 15,
+            "stock": 20,
+            "rating": 4.2,
+            "image": "https://example.com/images/backpack.jpg"
+        }
+    ],
+    "books": [
+        {
+            "id": 1,
+            "title": "Atomic Habits",
+            "author": "James Clear",
+            "genre": "Self-help",
+            "price": 450,
+            "rating": 4.8,
+            "stock": 12,
+            "image": "https://example.com/images/atomic-habits.jpg"
+        },
+        {
+            "id": 2,
+            "title": "Rich Dad Poor Dad",
+            "author": "Robert Kiyosaki",
+            "genre": "Finance",
+            "price": 380,
+            "rating": 4.6,
+            "stock": 20,
+            "image": "https://example.com/images/rich-dad.jpg"
+        },
+        {
+            "id": 3,
+            "title": "The Alchemist",
+            "author": "Paulo Coelho",
+            "genre": "Fiction",
+            "price": 300,
+            "rating": 4.7,
+            "stock": 18,
+            "image": "https://example.com/images/alchemist.jpg"
+        },
+        {
+            "id": 4,
+            "title": "Clean Code",
+            "author": "Robert C. Martin",
+            "genre": "Programming",
+            "price": 900,
+            "rating": 4.9,
+            "stock": 8,
+            "image": "https://example.com/images/clean-code.jpg"
+        },
+        {
+            "id": 5,
+            "title": "Harry Potter and the Sorcerer's Stone",
+            "author": "J.K. Rowling",
+            "genre": "Fantasy",
+            "price": 550,
+            "rating": 4.9,
+            "stock": 25,
+            "image": "https://example.com/images/harry-potter.jpg"
+        }
+    ]
+}
